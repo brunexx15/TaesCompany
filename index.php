@@ -1,13 +1,14 @@
-
+<!DOCTYPE html>
 <html>
     <head>
         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>TaesCompany</title>
-    </head>
+    </head>head>
     <body>
         <h1>TaesCompany</h1>
         
-            <img src="logo.png" alt="">
+            <img src="logo.png" alt="Logo da TaesCompany">
         <br/>
         
         <h2>Confira nossos produtos</h2>
@@ -16,11 +17,11 @@
         
         <br/>
         <br/>
-            Produtos: Nada
+            Produtos: Em desenvolvimento
         <br/>
-            Parceiros: 0 variavel inconstante 
+            Parceiros: 0 variável inconstante 
         <br/>
-            Tecnlogia: Não sei
+            Tecnologia: Não sei
         <br/>
             
             <h2>Entre em contato conosco:</h2>
