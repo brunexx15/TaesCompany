@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Determinação da Equação de Diferenças</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .formula {
+            background-color: #f4f4f4;
+            padding: 15px;
+            border-left: 4px solid #007cba;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+        }
+        .highlight {
+            background-color: #fff3cd;
+            padding: 10px;
+            border: 1px solid #ffeaa7;
+            border-radius: 4px;
+        }
+        .step {
+            background-color: #e8f4fd;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Determinação da Equação de Diferenças do Sistema</h1>
+    
+    <div class="highlight">
+        <h2>Estrutura Fornecida</h2>
+        <p>O sistema possui 5 parâmetros identificados como A, B, C, D, E, o que sugere um sistema de segunda ordem ou superior.</p>
+    </div>
+
+    <div class="step">
+        <h2>Passo 1: Identificação da Ordem do Sistema</h2>
+        <p>Com 5 parâmetros (A, B, C, D, E), temos duas possibilidades principais:</p>
+        <ul>
+            <li><strong>Sistema de 2ª ordem:</strong> y(k) + A·y(k-1) + B·y(k-2) = C·u(k) + D·u(k-1) + E·u(k-2)</li>
+            <li><strong>Sistema de 1ª ordem com 3 parâmetros de entrada:</strong> y(k) + A·y(k-1) = B·u(k) + C·u(k-1) + D·u(k-2) + E·u(k-3)</li>
+        </ul>
+    </div>
+
+    <div class="step">
+        <h2>Passo 2: Forma Padrão da Equação de Diferenças</h2>
+        <div class="formula">
+            <strong>Forma Geral:</strong><br>
+            y(k) + a₁y(k-1) + a₂y(k-2) + ... + aₙy(k-n) = b₀u(k) + b₁u(k-1) + b₂u(k-2) + ... + bₘu(k-m)
+        </div>
+    </div>
+
+    <div class="step">
+        <h2>Passo 3: Interpretação dos Parâmetros</h2>
+        <table border="1" style="width: 100%; border-collapse: collapse;">
+            <tr>
+                <th>Parâmetro</th>
+                <th>Possível Interpretação</th>
+                <th>Função</th>
+            </tr>
+            <tr>
+                <td>A</td>
+                <td>Coeficiente de y(k-1)</td>
+                <td>Influencia a memória de 1 período</td>
+            </tr>
+            <tr>
+                <td>B</td>
+                <td>Coeficiente de y(k-2) ou u(k)</td>
+                <td>Influencia a memória de 2 períodos ou entrada atual</td>
+            </tr>
+            <tr>
+                <td>C</td>
+                <td>Coeficiente de u(k) ou u(k-1)</td>
+                <td>Ganho da entrada atual ou de 1 período atrás</td>
+            </tr>
+            <tr>
+                <td>D</td>
+                <td>Coeficiente de u(k-1) ou u(k-2)</td>
+                <td>Ganho da entrada de 1 ou 2 períodos atrás</td>
+            </tr>
+            <tr>
+                <td>E</td>
+                <td>Coeficiente de u(k-2) ou u(k-3)</td>
+                <td>Ganho da entrada de 2 ou 3 períodos atrás</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="step">
+        <h2>Passo 4: Equações Possíveis</h2>
+        
+        <h3>Opção 1: Sistema de 2ª Ordem</h3>
+        <div class="formula">
+            y(k) + A·y(k-1) + B·y(k-2) = C·u(k) + D·u(k-1) + E·u(k-2)
+        </div>
+        
+        <h3>Opção 2: Sistema de 1ª Ordem com Múltiplas Entradas</h3>
+        <div class="formula">
+            y(k) + A·y(k-1) = B·u(k) + C·u(k-1) + D·u(k-2) + E·u(k-3)
+        </div>
+    </div>
+
+    <div class="step">
+        <h2>Passo 5: Determinação da Estabilidade</h2>
+        <p>Para verificar a estabilidade, precisamos analisar as raízes da equação característica:</p>
+        <div class="formula">
+            <strong>Sistema de 2ª ordem:</strong> z² + A·z + B = 0<br>
+            <strong>Sistema de 1ª ordem:</strong> z + A = 0
+        </div>
+        <p>O sistema será estável se todas as raízes estiverem dentro do círculo unitário |z| < 1.</p>
+    </div>
+
+    <div class="highlight">
+        <h2>Conclusão</h2>
+        <p>Para determinar a equação de diferenças exata, é necessário:</p>
+        <ol>
+            <li>Acessar o conteúdo específico dos links fornecidos</li>
+            <li>Identificar os valores numéricos dos parâmetros A, B, C, D, E</li>
+            <li>Determinar qual das estruturas propostas se aplica</li>
+            <li>Verificar a estabilidade do sistema resultante</li>
+        </ol>
+    </div>
+
+    <div class="step">
+        <h2>Exemplo Prático</h2>
+        <p>Se os parâmetros fossem: A = -0.5, B = 0.3, C = 1.0, D = 0.2, E = 0.1</p>
+        <div class="formula">
+            <strong>Equação de Diferenças (2ª ordem):</strong><br>
+            y(k) - 0.5·y(k-1) + 0.3·y(k-2) = 1.0·u(k) + 0.2·u(k-1) + 0.1·u(k-2)
+        </div>
+        <p>Esta seria a equação de diferenças do sistema com os parâmetros específicos.</p>
+    </div>
+</body>
+</html>
